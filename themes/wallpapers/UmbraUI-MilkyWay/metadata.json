@@ -1,0 +1,12 @@
+{
+  "KPlugin": {
+    "Id": "UmbraUI-MilkyWay",
+    "Name": "UmbraUI Milky Way",
+    "License": "Public Domain",
+    "Authors": [
+      {
+        "Name": "NPS / Jeremy M. White"
+      }
+    ]
+  }
+}

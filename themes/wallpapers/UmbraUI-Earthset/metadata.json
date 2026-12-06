@@ -1,0 +1,12 @@
+{
+  "KPlugin": {
+    "Id": "UmbraUI-Earthset",
+    "Name": "UmbraUI Earthset",
+    "License": "Public Domain",
+    "Authors": [
+      {
+        "Name": "NASA (Artemis II crew)"
+      }
+    ]
+  }
+}

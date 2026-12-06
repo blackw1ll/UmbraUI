@@ -1,0 +1,8 @@
+[Sound Theme]
+Name=UmbraUI
+Comment=Soft felt sounds, synthesized (umbraui)
+Inherits=ocean,freedesktop
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo

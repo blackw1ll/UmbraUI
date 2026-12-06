@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Id": "umbraui-dockglass",
+        "Name": "UmbraUI: glass dock",
+        "Name[ru]": "UmbraUI: стеклянный док",
+        "Description": "Makes bottom panels (the dock) translucent as a whole: background and icons",
+        "Description[ru]": "Нижние панели (док) полупрозрачные целиком — фон и значки",
+        "License": "GPL",
+        "Version": "1.0",
+        "EnabledByDefault": false
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}

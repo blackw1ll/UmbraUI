@@ -1,0 +1,2 @@
+{ "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": { "Id": "UmbraUI-splash", "Name": "UmbraUI splash", "Name[ru]": "UmbraUI (заставка без логотипа)", "Description": "Blurred wallpaper and a quiet progress bar, no logo", "Version": "1.0" } }

@@ -1,0 +1,14 @@
+{
+  "KPlugin": {
+    "Id": "org.umbraui.temps",
+    "Name": "UmbraUI Temperature",
+    "Description": "CPU/GPU temperature chips",
+    "Icon": "temperature-normal",
+    "Category": "System Information",
+    "Version": "0.1",
+    "License": "GPL-2.0+",
+    "Authors": [{ "Name": "blackw1ll" }]
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

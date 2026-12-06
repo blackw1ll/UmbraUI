@@ -1,0 +1,12 @@
+{
+  "KPlugin": {
+    "Id": "UmbraUI-Earth",
+    "Name": "UmbraUI Earth from Orion",
+    "License": "Public Domain",
+    "Authors": [
+      {
+        "Name": "Reid Wiseman / NASA"
+      }
+    ]
+  }
+}

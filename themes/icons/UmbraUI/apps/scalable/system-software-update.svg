@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64"><defs><linearGradient id="umbraSheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.06"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.01"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><defs><linearGradient id="umbraT" x1="0" y1="0" x2="0" y2="1"><stop stop-opacity="0.55" offset="0" stop-color="#474747"/><stop stop-opacity="0.55" offset="1" stop-color="#333"/></linearGradient><linearGradient id="umbraG" gradientUnits="userSpaceOnUse" x1="0" y1="2" x2="0" y2="20"><stop offset="0" stop-color="#7096cd"/><stop offset="1" stop-color="#597fc5"/></linearGradient></defs><g transform="translate(4 4) scale(2.5454)">
+ <defs>
+  <linearGradient id="a" x1="7.937" x2="7.937" y1="15.081" y2="1.852" gradientTransform="translate(.001 .016)scale(1.8897)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#5e84c9" offset="0"/>
+   <stop stop-color="#6e95ce" offset="1"/>
+  </linearGradient>
+ </defs>
+ <rect width="22" height="22" rx="5.2" fill="url(#umbraT)"/><rect width="22" height="22" rx="5.2" fill="url(#umbraSheen)"/>
+ <g transform="matrix(.49999 0 0 .49999 4.9999 5.2502)" fill="url(#umbraG)" stroke-linecap="round" stroke-linejoin="round">
+  <rect transform="rotate(45)" x="11.022" y="-5.95" width="10" height="2" rx="1" ry="1"/>
+  <rect transform="matrix(-.70711 .70711 .70711 .70711 0 0)" x="-5.949" y="11.021" width="10" height="2" rx="1" ry="1"/>
+  <rect x="11" y="6" width="2" height="13" rx="1" ry="1"/>
+ </g>
+ <path d="m11 3a8 8 0 0 0-8 8 8 8 0 0 0 8 8 8 8 0 0 0 8-8 8 8 0 0 0-8-8zm0 1a7 7 0 0 1 7 7 7 7 0 0 1-7 7 7 7 0 0 1-7-7 7 7 0 0 1 7-7z" fill="url(#umbraG)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.0325"/>
+</g></svg>
