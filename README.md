@@ -8,6 +8,8 @@ another one undoes it.
 
 ![UmbraUI desktop: top bar with temperatures around the clock, floating dock, "Earthset" wallpaper](screenshots/desktop.png)
 
+![UmbraUI login screen (SDDM): blurred wallpaper, clock, wine-red password field](screenshots/login.png)
+
 ## What you get
 
 | Part | What it does |
