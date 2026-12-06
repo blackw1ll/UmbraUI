@@ -6,7 +6,7 @@
 
 [English version](README.md)
 
-![Рабочий стол UmbraUI: верхняя строка с температурами вокруг часов, плавающий док, обои «Earthset»](screenshots/desktop.png)
+![Рабочий стол UmbraUI: верхняя строка с температурами вокруг часов, плавающий док, обои «Earthset», полупрозрачная Konsole](screenshots/desktop.png)
 
 ![Экран входа UmbraUI (SDDM): размытые обои, часы, бордовое поле пароля](screenshots/login.png)
 

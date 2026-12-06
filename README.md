@@ -6,7 +6,7 @@ another one undoes it.
 
 [Русская версия](README.ru.md)
 
-![UmbraUI desktop: top bar with temperatures around the clock, floating dock, "Earthset" wallpaper](screenshots/desktop.png)
+![UmbraUI desktop: top bar with temperatures around the clock, floating dock, "Earthset" wallpaper, translucent Konsole](screenshots/desktop.png)
 
 ![UmbraUI login screen (SDDM): blurred wallpaper, clock, wine-red password field](screenshots/login.png)
 
